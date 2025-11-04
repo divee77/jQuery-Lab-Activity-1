@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Politeknik Seberang Perai</title>
+
+  <!-- Link to External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- jQuery Mobile CSS & JS -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css"/>
+  <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+
+
+<body>
+    <!-- Header -->
+  <header class="page-header">
+    <h1>Q4: Contact Us with jQuery</h1>
+  </header>
+
+
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+  <a href="#" class="ui-btn ui-shadow ui-corner-all ui-btn-icon-left ui-icon-grid nav-button">About Us</a>
+  <a href="#" class="ui-btn ui-shadow ui-corner-all ui-btn-icon-left ui-icon-grid nav-button">Our Services</a>
+  <a href="#" class="ui-btn ui-shadow ui-corner-all ui-btn-icon-left ui-icon-grid nav-button">Registration Form</a>
+  <a href="#" class="ui-btn ui-shadow ui-corner-all ui-btn-icon-left ui-icon-grid nav-button">Contact Us</a>
+</div>
+
+
+  <!-- Logo -->
+  <img src="logo.png" alt="Politeknik Seberang Perai Logo" class="logo">
+
+  <!-- Contact Information -->
+  <div class="contact-info">
+    <p><a href="https://wa.me/60174256942" target="_blank">Send a WhatsApp message</a></p>
+    <p>Call: +60 17-4256942</p>
+    <p>Email: diveneswari@gmail.com</p>
+    <p>Address:<br>
+      Politeknik Seberang Perai,<br>
+      Jalan Permatang Pauh,<br>
+      13500 Permatang Pauh, Pulau Pinang, Malaysia
+    </p>
+  </div>
+
+      <!-- Social Media -->
+    <div class="social-media">
+      <a href="#"class="ui-btn ui-btn-inline ui-icon-plus ui-btn-icon-left">Add Us on Facebook</a>
+      <a href="#"class="ui-btn ui-btn-inline ui-icon-plus ui-btn-icon-left">Add Us on Twitter</a>
+      <a href="#"class="ui-btn ui-btn-inline ui-icon-plus ui-btn-icon-left">Add Us on Instagram</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Politeknik Seberang Perai.
+  </footer>
+
+  <!-- jQuery Script -->
+  <script>
+    $(document).ready(function(){
+      // Animate logo when page loads
+      $(".logo").hide().slideDown(2000);
+
+    // Hover effect for navigation buttons
+$(".nav-button").hover(
+  function() {
+    $(this).css("background-color", "#d1b3ff");
+  },
+  function() {
+    $(this).css("background-color", "#037fab");
+  }
+);
+
+// Click event to hide or show contact info
+$(".nav-button:last").click(function(){
+  $(".contact-info").slideToggle(1000);
+});
+
+
+      // Animate social buttons on hover
+      $(".social-media").hover(function(){
+        $(this).animate({opacity: 0.7}, 200);
+      }, function(){
+        $(this).animate({opacity: 1}, 200);
+      });
+    });
+  </script>
+</body>
+</html>

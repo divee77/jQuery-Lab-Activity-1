@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Themes</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+
+         <!-- Custom Theme -->
+    <style>
+        
+        .ui-page {
+            background-color: #af83e8 !important;
+        }
+
+        
+        .ui-header {
+            background-color: black!important; 
+            color: white !important;
+        }
+
+        
+        .ui-footer {
+            background-color: #330347 !important; 
+            color: white !important;
+        }
+
+        .ui-listview li {
+            background-color: #8e0e5d !important; 
+            color: gold!important; 
+        }
+
+        
+        .ui-listview li a {
+            color: #4b0082 !important; 
+            font-weight: bold;
+        }
+
+        
+        .ui-listview li a:hover {
+            background-color: #48d3a3 !important;
+            color: white !important;
+        }
+
+        
+        input[data-type="search"] {
+            background-color: #fff0f5 !important;
+            color: #4b0082 !important;
+        }
+    </style>
+
+
+        <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+        <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    </head>
+    <body>
+
+        <div data-role="page" id="page1" >
+
+            <div data-role="header" >
+                <h1>Header</h1>
+            </div>
+
+            
+            <div data-role="main" class="ui-content">
+
+                <h3>Readonly, Unordered List</h3>
+                <ul data-role="listview" data-inset="true" data-filter="true" data-filter-placeholder="search it...Get it">
+                    <li>HTML</li>
+                    <li>Css</li>
+                    <li>Javascript</li>
+                    <li>Bootstrap</li>
+                </ul>
+
+                <h3>Readonly, ordered List</h3>
+                <ol data-role="listview" data-inset="true"  data-filter="true" data-filter-placeholder="search it...Get it" data-filter-reveal="true">
+                    <li>HTML</li>
+                    <li>Css</li>
+                    <li>Javascript</li>
+                    <li>Bootstrap</li>
+                </ol>
+
+                <h3>Clickable,List</h3>
+                <ul data-role="listview" data-inset="true">
+                    <li data-icon="home"><a href="">HTML</a></li>
+                    <li><a href="#css">Css</a></li>
+                    <li><a href="">Javascript</a></li>
+                    <li><a href="">Bootstrap</a></li>
+                </ul>
+
+
+
+                
+               
+            </div>
+
+            <div data-role="footer"  data-position="fixed">
+                <h4>© Diveneswari 10DIT23F2016</h4>
+            </div>
+
+        </div>
+
+        </body>
+        </html>
